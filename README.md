@@ -184,9 +184,7 @@ resolves to a specific version of this package.
 
 ## 12. License
 
-No license file is included in this package as delivered; the study team should
-add a `LICENSE` file (e.g. MIT for code, CC-BY-4.0 for data/tables) before public
-release. See `REPRODUCIBILITY_GUIDE.md` Section 1.
+ MIT for code, CC-BY-4.0 for data/tables  See `REPRODUCIBILITY_GUIDE.md` Section 1.
 
 ## 13. Contact / Maintainers
 
