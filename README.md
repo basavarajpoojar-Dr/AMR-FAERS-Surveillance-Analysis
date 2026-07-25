@@ -188,4 +188,9 @@ resolves to a specific version of this package.
 
 ## 13. Contact / Maintainers
 
-To be completed by the study team prior to GitHub/Zenodo publication.
+Basavaraj Poojar 
+              PhD Clinical Pharmacology (MAHE Manipal)
+basavaraj.poojar@manipal.edu.my 
+https://orcid.org/0000-0002-4974-1921
+https://www.researchgate.net/profile/Basavaraj-Poojar?ev=prf_overview
+
